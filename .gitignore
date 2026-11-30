@@ -1,0 +1,4 @@
+/fileguard
+/*.o
+/data/*
+!/data/.gitkeep
